@@ -1,0 +1,121 @@
+body {
+    
+    background-color: white;
+    margin: 40px;
+    padding: 20px;
+   
+    text-align: center;
+    
+ 
+ 
+}
+
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    border: 5px solid black;
+    border-radius: 20px;
+     box-shadow: 10px 10px 5px black;
+    background-color:#4caf50;
+    text-decoration: solid underline;
+  
+    line-height: 30px;
+    text-align: center;text-decoration:solid underline;
+    padding: 5px;
+    margin-bottom: 30px;
+    
+}
+img{
+    
+    width: 100px;
+    height: 100px;
+    border: 5px solid black;
+    border-radius: 20px;
+     box-shadow: 10px 10px 5px black;
+    background-color: #4caf50;
+ 
+    line-height: 10px;
+    text-align: center;text-decoration:solid underline;
+    padding: 5px;
+}
+.mes{
+        border: 5px solid black;
+        border-radius: 10px;
+        box-shadow: 10px 10px 10px black;
+        background-color:#4caf50;
+        line-height: 20px;
+        text-align: center;
+        padding: 10px;
+}
+.meses{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top: 20px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+ol{
+    border-radius: 10px;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 30px;
+    padding: 50px;
+}
+.first-day{ grid-column: 4;
+}
+.second-day{ grid-column: 7;
+}
+.third-day{
+        grid-column: 2;
+}
+.grupos{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    text-align: center;
+    }
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.menu{
+    
+    text-align: left;
+    background-color:white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 1px;
+    margin-top: 1px;
+}
+.menu li{
+        
+    padding: 5px;
+    position: relative;
+    display: inline-block;
+   
+   
+}
+
+.menu li:hover {
+        
+        background-color:#4caf50;
+        cursor: pointer;
+        }
+
+.feriados{
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 8px;
+    text-align: left;
+    margin-top: 5px;
+    background-color:cadetblue;
+    padding: 3px;
+    }        
+
+
+
